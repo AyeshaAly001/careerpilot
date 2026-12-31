@@ -2,12 +2,24 @@
 
 An AI career assistant that reads your CV, matches it to jobs with verified evidence, runs mock interviews, and plans what to learn next.
 
+It runs on Gemini, Groq, OpenRouter or a local Ollama model, and moves to the next provider if one is unavailable.
+
+![Job match report showing which requirements the CV supports, with quoted evidence](docs/images/job-match.png)
+
 - **CV intelligence:** PDF to structured profile, with chat that cites the lines it used
 - **Job match:** requirement-by-requirement evidence, a score computed in code, CV edits
 - **Interviews:** technical or HR, follow-up questions, rubric scoring
 - **Career mentor:** a tool-calling agent with memory you can inspect
 - **Roadmap:** weekly tasks built from your skill gaps
 - **Evaluation:** measured retrieval and answer quality, plus per-user model usage
+
+| Dashboard | CV chat with sources |
+| --- | --- |
+| ![Dashboard with progress and the next step](docs/images/dashboard.png) | ![CV profile beside a chat answer that cites its source](docs/images/cv-chat.png) |
+| **Mock interview** | **Career mentor** |
+| ![Interview answer scored for relevance, depth and clarity](docs/images/interview.png) | ![Mentor conversation using job match results](docs/images/mentor.png) |
+
+Screenshots use a fictional CV.
 
 See [docs/architecture.md](docs/architecture.md) for the diagram, decisions, guardrails and limitations.
 
@@ -17,7 +29,7 @@ You need Node 20+, [uv](https://docs.astral.sh/uv/), and either a free API key o
 
 ```bash
 cd backend
-cp .env.example .env          # add a key, or run: ollama pull qwen2.5:3b-instruct
+cp .env.example .env          # add a key, or set OLLAMA_MODEL to a model you have pulled
 uv sync
 uv run uvicorn app.main:app --port 8000
 ```
@@ -44,7 +56,7 @@ cd backend
 uv run pytest
 uv run python -m app.evaluation.run retrieval
 uv run python -m app.evaluation.run answers --provider gemini
-uv run python -m app.evaluation.run answers --provider ollama --model qwen2.5:3b-instruct
+uv run python -m app.evaluation.run answers --provider ollama
 ```
 
 The dataset has 60 questions about three fictional CVs: 45 answerable and 15 that the CV cannot answer.
@@ -60,13 +72,13 @@ Retrieval over the 45 answerable questions: how often the passage containing the
 
 The CVs are short, so a top 5 result covers much of the document; top 1 and MRR say more. With 45 questions, one question is worth about 2 points, so small differences are not conclusive. Reranking takes about 1.1 s per question on an Intel laptop CPU, against 0.04 s for hybrid search alone.
 
-Answers from three models over the same 60 questions, 45 answerable from the CV and 15 not:
+Answers from three providers over the same 60 questions, 45 answerable from the CV and 15 not:
 
-| Model | Completed | Correct | Right source cited | Correct refusals | Median time |
+| Provider | Completed | Correct | Right source cited | Correct refusals | Median time |
 | --- | --- | --- | --- | --- | --- |
-| `gemini-flash-lite-latest` (gemini) | 60 of 60 | 45 of 45 | 45 of 45 | 15 of 15 | 3.3 s |
-| `openai/gpt-oss-120b` (groq) | 37 of 60 | 30 of 30 | 30 of 30 | 7 of 7 | 2.1 s |
-| `qwen2.5:3b-instruct` (ollama) | 60 of 60 | 41 of 45 | 40 of 45 | 15 of 15 | 6.7 s |
+| Gemini | 60 of 60 | 45 of 45 | 45 of 45 | 15 of 15 | 3.3 s |
+| Groq | 37 of 60 | 30 of 30 | 30 of 30 | 7 of 7 | 2.1 s |
+| Ollama (small local model) | 60 of 60 | 41 of 45 | 40 of 45 | 15 of 15 | 6.7 s |
 
 Groq stopped early because its free tier reached 100 requests for the day, so its row covers fewer questions.
 
@@ -74,9 +86,9 @@ Groq stopped early because its free tier reached 100 requests for the day, so it
 
 The runs also found real bugs:
 
-- The 3B model repeated a sample answer from the prompt as if it were a fact about the CV. The prompt no longer contains one.
+- The local model repeated a sample answer from the prompt as if it were a fact about the CV. The prompt no longer contains one.
 - It sometimes replied with only a source number. Those replies are now retried. Together with prompt changes, this took it from 62% to 91% correct.
-- GPT-OSS cites sources as `【1】`, so its citations were being lost. Both styles are now read.
+- The Groq model cites sources as `【1】`, so its citations were being lost. Both styles are now read.
 
 Runs are saved to `datasets/results/` and shown on the Evaluation page.
 
