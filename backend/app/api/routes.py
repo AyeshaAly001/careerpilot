@@ -433,19 +433,18 @@ def usage(user: User = Depends(current_user), db: Session = Depends(get_db)):
         select(
             LLMCall.task,
             LLMCall.provider,
-            LLMCall.model,
             func.count(),
             func.sum(case((LLMCall.ok, 0), else_=1)),
             func.avg(LLMCall.latency_ms),
             func.sum(LLMCall.prompt_tokens + LLMCall.completion_tokens),
         )
         .where(LLMCall.user_id == user.id)
-        .group_by(LLMCall.task, LLMCall.provider, LLMCall.model)
+        .group_by(LLMCall.task, LLMCall.provider)
         .order_by(LLMCall.task)
     )
-    keys = ("task", "provider", "model", "calls", "errors", "avg_latency_ms", "tokens")
+    keys = ("task", "provider", "calls", "errors", "avg_latency_ms", "tokens")
     return [
-        {**dict(zip(keys, row)), "avg_latency_ms": round(row[5]), "tokens": int(row[6] or 0)}
+        {**dict(zip(keys, row)), "avg_latency_ms": round(row[4]), "tokens": int(row[5] or 0)}
         for row in rows
     ]
 

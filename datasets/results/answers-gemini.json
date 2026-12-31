@@ -1,6 +1,5 @@
 {
   "provider": "gemini",
-  "model": "gemini-flash-lite-latest",
   "cases": 60,
   "errors": 0,
   "answer_accuracy": 1.0,

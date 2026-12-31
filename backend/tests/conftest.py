@@ -7,6 +7,7 @@ os.environ["DATABASE_URL"] = ""
 os.environ["SUPABASE_URL"] = "https://project.supabase.co"
 os.environ["SUPABASE_JWT_SECRET"] = "s" * 40
 os.environ["LLM_PROVIDERS"] = "ollama"
+os.environ["OLLAMA_MODEL"] = "test-model"
 os.environ["GUEST_DAILY_CALLS"] = "60"
 os.environ["DEMO_SESSIONS_PER_IP_HOUR"] = "1000"
 

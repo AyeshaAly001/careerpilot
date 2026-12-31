@@ -20,16 +20,16 @@ class Settings(BaseSettings):
     supabase_jwt_secret: str = ""  # only for projects still on legacy HS256 signing
     demo_secret: str = ""  # empty -> generated once and stored in data_dir
 
-    # Providers are tried in this order; those without credentials are skipped.
+    # Providers are tried in this order; those without a key and a model are skipped.
     llm_providers: str = "gemini,groq,openrouter,ollama"
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-flash-lite-latest"
+    gemini_model: str = ""
     groq_api_key: str = ""
-    groq_model: str = "openai/gpt-oss-120b"
+    groq_model: str = ""
     openrouter_api_key: str = ""
-    openrouter_model: str = "openrouter/free"
+    openrouter_model: str = ""
     ollama_base_url: str = "http://localhost:11434"
-    ollama_model: str = "qwen2.5:3b-instruct"
+    ollama_model: str = ""
     ollama_enabled: bool = True
     # Longest silence allowed before trying the next provider. Local models need far longer.
     llm_timeout_seconds: float = 25

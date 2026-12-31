@@ -71,7 +71,9 @@ def configured_providers() -> list[Provider]:
     return [
         known[name]
         for name in order
-        if name in known and (known[name].api_key or (name == "ollama" and s.ollama_enabled))
+        if name in known
+        and known[name].model
+        and (known[name].api_key or (name == "ollama" and s.ollama_enabled))
     ]
 
 
@@ -133,7 +135,7 @@ class LLM:
     ) -> Iterator[str | LLMResult]:
         """Yield text deltas, then one final LLMResult."""
         if not self.providers:
-            raise LLMError("No AI provider is configured. Add an API key to backend/.env.")
+            raise LLMError("No AI provider is configured. Add a key and a model to backend/.env.")
         for provider in self.providers:
             started = False
             try:

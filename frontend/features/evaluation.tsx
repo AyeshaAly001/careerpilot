@@ -12,6 +12,13 @@ const MODES: Record<string, string> = {
   rerank: "Hybrid with reranking",
 };
 
+const PROVIDERS: Record<string, string> = {
+  gemini: "Gemini",
+  groq: "Groq",
+  openrouter: "OpenRouter",
+  ollama: "Ollama (local)",
+};
+
 const percent = (value: number | null) => (value === null ? "n/a" : `${Math.round(value * 100)}%`);
 const seconds = (value: number | null) => (value === null ? "n/a" : `${value.toFixed(1)} s`);
 
@@ -131,10 +138,10 @@ export function EvaluationPage() {
         >
           {answers.length > 0 && (
             <Table
-              caption="Answer quality by model"
-              head={["Model", "Correct", "Right source cited", "Correct refusals", "Median", "95th percentile", "Cases", "Errors"]}
+              caption="Answer quality by provider"
+              head={["Provider", "Correct", "Right source cited", "Correct refusals", "Median", "95th percentile", "Cases", "Errors"]}
               rows={answers.map((a) => [
-                `${a.model} (${a.provider})`,
+                PROVIDERS[a.provider] ?? a.provider,
                 percent(a.answer_accuracy),
                 percent(a.citation_accuracy),
                 percent(a.correct_refusals),
@@ -157,10 +164,10 @@ export function EvaluationPage() {
           {usage.data.length > 0 && (
             <Table
               caption="AI usage by task"
-              head={["Task", "Model", "Calls", "Failed", "Average time", "Tokens"]}
+              head={["Task", "Provider", "Calls", "Failed", "Average time", "Tokens"]}
               rows={usage.data.map((u) => [
                 u.task.replaceAll("_", " "),
-                u.model,
+                PROVIDERS[u.provider] ?? u.provider,
                 u.calls,
                 u.errors,
                 seconds(u.avg_latency_ms / 1000),

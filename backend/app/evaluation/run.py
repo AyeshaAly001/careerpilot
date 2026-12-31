@@ -1,7 +1,7 @@
 """Evaluate retrieval and grounded answering on the fixed dataset.
 
     uv run python -m app.evaluation.run retrieval
-    uv run python -m app.evaluation.run answers --provider ollama --model qwen2.5:3b-instruct
+    uv run python -m app.evaluation.run answers --provider ollama
 
 `expected` is a string the CV contains, so scoring needs no LLM judge. Results land in
 datasets/results and are shown on the Evaluation page.
@@ -132,7 +132,6 @@ def evaluate_answers(
     seconds = [r["seconds"] for r in rows if "seconds" in r]
     return {
         "provider": provider.name,
-        "model": provider.model,
         "cases": len(cases),
         **rates(rows),
         "p50_seconds": round(percentile(seconds, 0.5), 2) if seconds else None,
@@ -180,8 +179,7 @@ def main() -> None:
                     parser.error("that provider is not configured")
                 provider = replace(providers[0], model=args.model or providers[0].model)
                 report = evaluate_answers(db, cvs, cases, user, provider, args.pause)
-                slug = normalize(provider.model).replace(" ", "-")
-                filename = f"answers-{provider.name}-{slug}.json"
+                filename = f"answers-{provider.name}.json"
         finally:
             delete_user(db, user)
     report["run_at"] = datetime.now(UTC).isoformat(timespec="seconds")

@@ -1,6 +1,5 @@
 {
   "provider": "ollama",
-  "model": "qwen2.5:3b-instruct",
   "cases": 60,
   "errors": 0,
   "answer_accuracy": 0.911,

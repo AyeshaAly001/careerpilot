@@ -187,3 +187,12 @@ def test_structured_repairs_once(monkeypatch):
 )
 def test_evaluation_scoring(expected, accept, answer, correct):
     assert is_correct({"expected": expected, "accept": accept}, answer) is correct
+
+
+def test_providers_need_a_key_and_a_model(monkeypatch):
+    settings = llm_module.get_settings().model_copy(
+        update={"llm_providers": "gemini,groq,ollama", "gemini_api_key": "k", "gemini_model": "",
+                "groq_api_key": "k", "groq_model": "m", "ollama_model": ""}
+    )  # fmt: skip
+    monkeypatch.setattr(llm_module, "get_settings", lambda: settings)
+    assert [p.name for p in llm_module.configured_providers()] == ["groq"]

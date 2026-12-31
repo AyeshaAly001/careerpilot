@@ -237,7 +237,8 @@ def test_daily_limit(client, guest):
         db.commit()
     body = {"kind": "mentor", "message": "x"}
     assert client.post("/api/chat", json=body, headers=guest).status_code == 429
-    assert client.get("/api/usage", headers=guest).json()[0]["calls"] == 60
+    row = client.get("/api/usage", headers=guest).json()[0]
+    assert (row["calls"], row["avg_latency_ms"], row["tokens"]) == (60, 1, 0)
 
 
 def test_deleting_an_account_removes_everything(client, guest, script):

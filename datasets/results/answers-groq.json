@@ -1,6 +1,5 @@
 {
   "provider": "groq",
-  "model": "openai/gpt-oss-120b",
   "cases": 60,
   "errors": 23,
   "answer_accuracy": 1.0,

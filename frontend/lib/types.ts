@@ -99,7 +99,6 @@ export type Evaluations = {
   } | null;
   answers: {
     provider: string;
-    model: string;
     cases: number;
     errors: number;
     answer_accuracy: number | null;
@@ -114,7 +113,6 @@ export type Evaluations = {
 export type Usage = {
   task: string;
   provider: string;
-  model: string;
   calls: number;
   errors: number;
   avg_latency_ms: number;

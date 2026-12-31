@@ -108,7 +108,7 @@ def is_refusal(answer: str) -> bool:
 
 def clean_citations(answer: str, source_count: int) -> tuple[str, list[int]]:
     """Remove citation markers that point at no source; return the ones that remain."""
-    # GPT-OSS models write citations as 【1】 or 【1†L2】, whatever the prompt asks for.
+    # Some models write citations as 【1】 or 【1†L2】, whatever the prompt asks for.
     answer = re.sub(r"\s*【(\d+)[^】]*】", r" [\1]", answer)
     used: list[int] = []
 

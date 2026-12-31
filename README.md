@@ -29,7 +29,7 @@ You need Node 20+, [uv](https://docs.astral.sh/uv/), and either a free API key o
 
 ```bash
 cd backend
-cp .env.example .env          # add a key, or set OLLAMA_MODEL to a model you have pulled
+cp .env.example .env          # add a provider key and the model to use
 uv sync
 uv run uvicorn app.main:app --port 8000
 ```
@@ -41,7 +41,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000 and choose **Start demo**. The first start downloads two small embedding models.
+Open the address it prints and choose **Start demo**. The first start downloads two small embedding models.
 
 With Ollama, start the server with `OLLAMA_CONTEXT_LENGTH=16384`. Its default context can silently cut off long CVs.
 
