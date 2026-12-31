@@ -1,0 +1,43 @@
+Rowan Ellery
+Machine Learning Engineer
+Leeds, United Kingdom | rowan.ellery@example.com | github.com/example-rowan
+
+Professional Summary
+Machine learning engineer with four years of experience building natural language processing services in Python. Comfortable taking models from notebook to production.
+
+Work Experience
+Machine Learning Engineer, Northgate Analytics
+March 2024 - Present
+- Built a document classification service with FastAPI and PyTorch that processes 40,000 insurance claims per month.
+- Reduced average inference latency from 900 ms to 310 ms by exporting models to ONNX.
+- Set up model monitoring with Prometheus and Grafana.
+- Mentored two junior data scientists.
+Data Analyst, Brightwater Retail
+July 2022 - February 2024
+- Automated weekly sales reporting in Python and SQL, saving six hours of manual work each week.
+- Built Tableau dashboards used by 25 store managers.
+- Ran A/B tests on email campaigns.
+
+Projects
+PaperTrail
+A retrieval-augmented question answering tool for research papers, built with LangChain, ChromaDB and Streamlit. Answers include page-level citations.
+SignSpeak
+A computer vision prototype that recognises 24 static hand signs from a webcam using MediaPipe and a small neural network.
+
+Technical Skills
+Languages: Python, SQL, Bash
+Machine learning: PyTorch, scikit-learn, Hugging Face Transformers, ONNX
+Tools: Docker, Git, GitHub Actions, PostgreSQL, FastAPI
+Cloud: AWS S3 and EC2
+
+Education
+MSc Data Science, University of Sheffield
+2021 - 2022, Distinction
+BSc Mathematics, University of Hull
+2018 - 2021, First Class Honours
+
+Certifications
+AWS Certified Cloud Practitioner, 2024
+
+Languages
+English (native), Spanish (conversational)

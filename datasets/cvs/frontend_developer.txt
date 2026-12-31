@@ -1,0 +1,40 @@
+Imani Castellan
+Frontend Developer
+Lisbon, Portugal | imani.castellan@example.com
+
+Summary
+Frontend developer focused on accessible, fast web applications. Six years of commercial experience with React and TypeScript.
+
+Experience
+Senior Frontend Developer, Tidepool Travel
+January 2023 - Present
+- Lead a team of four frontend developers working on a hotel booking platform.
+- Rebuilt the checkout flow in Next.js, raising completed bookings by 12 percent.
+- Introduced Playwright end-to-end tests covering 80 critical user journeys.
+Frontend Developer, Quillstone Media
+May 2020 - December 2022
+- Developed a design system of 45 React components documented in Storybook.
+- Brought the main news site to WCAG 2.1 AA conformance.
+- Cut the JavaScript bundle size by 38 percent through code splitting.
+
+Projects
+Palette Lab
+An open source colour contrast checker with 1,200 GitHub stars, built with Svelte.
+Trailhead
+A progressive web app for offline hiking maps using Mapbox and IndexedDB.
+
+Skills
+Languages: TypeScript, JavaScript, HTML, CSS
+Frameworks: React, Next.js, Svelte, Tailwind CSS
+Testing: Playwright, Jest, Testing Library
+Tools: Figma, Storybook, Vite, GitLab CI
+
+Education
+BA Interaction Design, University of Porto
+2016 - 2019
+
+Awards
+Best Accessible Website, Iberian Web Awards 2022
+
+Languages
+Portuguese (native), English (fluent), French (basic)

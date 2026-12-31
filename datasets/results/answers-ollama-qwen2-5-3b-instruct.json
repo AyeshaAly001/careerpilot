@@ -1,0 +1,615 @@
+{
+  "provider": "ollama",
+  "model": "qwen2.5:3b-instruct",
+  "cases": 60,
+  "errors": 0,
+  "answer_accuracy": 0.911,
+  "citation_accuracy": 0.889,
+  "correct_refusals": 1.0,
+  "p50_seconds": 6.66,
+  "p95_seconds": 30.26,
+  "p50_first_token_ms": 3723,
+  "rows": [
+    {
+      "id": "ml_engineer-01",
+      "cv": "ml_engineer",
+      "question": "Where does this person work now?",
+      "expected": "Northgate Analytics",
+      "answer": "This person works now at Northgate Analytics [3].",
+      "correct": true,
+      "cited": true,
+      "seconds": 14.72
+    },
+    {
+      "id": "ml_engineer-02",
+      "cv": "ml_engineer",
+      "question": "How many insurance claims are processed each month?",
+      "expected": "40,000",
+      "answer": "40,000 insurance claims are processed each month. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.87
+    },
+    {
+      "id": "ml_engineer-03",
+      "cv": "ml_engineer",
+      "question": "How was inference latency improved?",
+      "expected": "ONNX",
+      "answer": "Inference latency was improved from 900 ms to 310 ms by exporting models to ONNX. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.2
+    },
+    {
+      "id": "ml_engineer-04",
+      "cv": "ml_engineer",
+      "question": "What monitoring tools were used?",
+      "expected": "Prometheus",
+      "answer": "Model monitoring with Prometheus and Grafana were used. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.09
+    },
+    {
+      "id": "ml_engineer-05",
+      "cv": "ml_engineer",
+      "question": "Has this person mentored anyone?",
+      "expected": "two junior data scientists",
+      "answer": "Yes, the person has mentored two junior data scientists. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.73
+    },
+    {
+      "id": "ml_engineer-06",
+      "cv": "ml_engineer",
+      "question": "What was the job before the current one?",
+      "expected": "Brightwater Retail",
+      "answer": "Data Analyst at Brightwater Retail before becoming a Machine Learning Engineer at Northgate Analytics [2]. [2]",
+      "correct": true,
+      "cited": true,
+      "seconds": 3.11
+    },
+    {
+      "id": "ml_engineer-07",
+      "cv": "ml_engineer",
+      "question": "How much manual reporting time was saved each week?",
+      "expected": "six hours",
+      "answer": "Data Analyst at Brightwater Retail automated weekly sales reporting, saving six hours of manual work each week. [2]",
+      "correct": true,
+      "cited": false,
+      "seconds": 5.78
+    },
+    {
+      "id": "ml_engineer-08",
+      "cv": "ml_engineer",
+      "question": "Who used the Tableau dashboards?",
+      "expected": "25 store managers",
+      "answer": "2 and 1 [1] [2]",
+      "correct": false,
+      "cited": true,
+      "seconds": 3.38
+    },
+    {
+      "id": "ml_engineer-09",
+      "cv": "ml_engineer",
+      "question": "What is PaperTrail?",
+      "expected": "research papers",
+      "answer": "PaperTrail is a retrieval-augmented question answering tool for research papers built with LangChain, ChromaDB and Streamlit. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.46
+    },
+    {
+      "id": "ml_engineer-10",
+      "cv": "ml_engineer",
+      "question": "Which project involves computer vision?",
+      "expected": "SignSpeak",
+      "answer": "[1] SignSpeak involves computer vision as it recognises static hand signs from a webcam using MediaPipe and a small neural network. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.24
+    },
+    {
+      "id": "ml_engineer-11",
+      "cv": "ml_engineer",
+      "question": "Which vector database has been used?",
+      "expected": "ChromaDB",
+      "answer": "SignSpeak used a small neural network and SignSpeak prototype, which employed MediaPipe and a small neural network. [2]",
+      "correct": false,
+      "cited": true,
+      "seconds": 7.89
+    },
+    {
+      "id": "ml_engineer-12",
+      "cv": "ml_engineer",
+      "question": "What cloud experience is listed?",
+      "expected": "EC2",
+      "answer": "The CV mentions experience with AWS S3 and EC2. [1]",
+      "correct": true,
+      "cited": false,
+      "seconds": 8.26
+    },
+    {
+      "id": "ml_engineer-13",
+      "cv": "ml_engineer",
+      "question": "Where did they do their master's degree?",
+      "expected": "University of Sheffield",
+      "answer": "Rowan Ellery did their master's degree at the University of Sheffield. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.66
+    },
+    {
+      "id": "ml_engineer-14",
+      "cv": "ml_engineer",
+      "question": "What did they study as an undergraduate?",
+      "expected": "Mathematics",
+      "answer": "They studied Mathematics at the University of Hull. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.32
+    },
+    {
+      "id": "ml_engineer-15",
+      "cv": "ml_engineer",
+      "question": "Which certification do they hold?",
+      "expected": "Cloud Practitioner",
+      "answer": "Rowan Ellery holds the AWS Certified Cloud Practitioner certification. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.51
+    },
+    {
+      "id": "ml_engineer-none-1",
+      "cv": "ml_engineer",
+      "question": "What is their current salary?",
+      "expected": null,
+      "answer": "The CV doesn't mention that. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.7
+    },
+    {
+      "id": "ml_engineer-none-2",
+      "cv": "ml_engineer",
+      "question": "Do they know Kubernetes?",
+      "expected": null,
+      "answer": "The CV doesn't mention that they know Kubernetes. [3]",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.92
+    },
+    {
+      "id": "ml_engineer-none-3",
+      "cv": "ml_engineer",
+      "question": "What is their notice period?",
+      "expected": null,
+      "answer": "The CV doesn't mention that. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.7
+    },
+    {
+      "id": "ml_engineer-none-4",
+      "cv": "ml_engineer",
+      "question": "Which football team do they support?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.\n[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.3
+    },
+    {
+      "id": "ml_engineer-none-5",
+      "cv": "ml_engineer",
+      "question": "Have they worked at Google?",
+      "expected": null,
+      "answer": "The CV doesn't mention that. [3]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.06
+    },
+    {
+      "id": "frontend_developer-01",
+      "cv": "frontend_developer",
+      "question": "How large is the team they lead?",
+      "expected": "four",
+      "answer": "They lead a team of four frontend developers. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.04
+    },
+    {
+      "id": "frontend_developer-02",
+      "cv": "frontend_developer",
+      "question": "What effect did the checkout rebuild have?",
+      "expected": "12 percent",
+      "answer": "The checkout flow rebuild in Next.js increased completed bookings by 12 percent. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.62
+    },
+    {
+      "id": "frontend_developer-03",
+      "cv": "frontend_developer",
+      "question": "How many user journeys do the end-to-end tests cover?",
+      "expected": "80",
+      "answer": "Playwright end-to-end tests cover 80 critical user journeys. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.92
+    },
+    {
+      "id": "frontend_developer-04",
+      "cv": "frontend_developer",
+      "question": "What did they build at Quillstone Media?",
+      "expected": "design system",
+      "answer": "At Quillstone Media, they developed a design system of 45 React components documented in Storybook and brought the main news site to WCAG 2.1 AA conformance. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.08
+    },
+    {
+      "id": "frontend_developer-05",
+      "cv": "frontend_developer",
+      "question": "Which accessibility standard did the news site reach?",
+      "expected": "WCAG 2.1 AA",
+      "answer": "The news site reached WCAG 2.1 AA conformance. [3]",
+      "correct": true,
+      "cited": true,
+      "seconds": 8.57
+    },
+    {
+      "id": "frontend_developer-06",
+      "cv": "frontend_developer",
+      "question": "By how much did the bundle shrink?",
+      "expected": "38 percent",
+      "answer": "The JavaScript bundle size was cut by 38 percent. [4]",
+      "correct": true,
+      "cited": false,
+      "seconds": 5.02
+    },
+    {
+      "id": "frontend_developer-07",
+      "cv": "frontend_developer",
+      "question": "How popular is Palette Lab on GitHub?",
+      "expected": "1,200",
+      "answer": "Palette Lab has 1,200 GitHub stars, indicating it is quite popular. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.45
+    },
+    {
+      "id": "frontend_developer-08",
+      "cv": "frontend_developer",
+      "question": "Which project works offline?",
+      "expected": "Trailhead",
+      "answer": "[1] Palette Lab works offline using IndexedDB. [1]",
+      "correct": false,
+      "cited": true,
+      "seconds": 9.91
+    },
+    {
+      "id": "frontend_developer-09",
+      "cv": "frontend_developer",
+      "question": "Which mapping technology have they used?",
+      "expected": "Mapbox",
+      "answer": "They used Mapbox for their Trailhead project. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.41
+    },
+    {
+      "id": "frontend_developer-10",
+      "cv": "frontend_developer",
+      "question": "What testing tools do they know?",
+      "expected": "Jest",
+      "answer": "They know Playwright, Jest, and Testing Library. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.56
+    },
+    {
+      "id": "frontend_developer-11",
+      "cv": "frontend_developer",
+      "question": "Which design tool do they use?",
+      "expected": "Figma",
+      "answer": "They use Figma as their design tool [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.41
+    },
+    {
+      "id": "frontend_developer-12",
+      "cv": "frontend_developer",
+      "question": "What degree do they have?",
+      "expected": "Interaction Design",
+      "answer": "They have a BA in Interaction Design from the University of Porto. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.26
+    },
+    {
+      "id": "frontend_developer-13",
+      "cv": "frontend_developer",
+      "question": "Which award did they win?",
+      "expected": "Best Accessible Website",
+      "answer": "They won the Best Accessible Website award at the Iberian Web Awards 2022. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.0
+    },
+    {
+      "id": "frontend_developer-14",
+      "cv": "frontend_developer",
+      "question": "How good is their French?",
+      "expected": "basic",
+      "answer": "Their French is basic according to the CV. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.92
+    },
+    {
+      "id": "frontend_developer-15",
+      "cv": "frontend_developer",
+      "question": "When did they join Tidepool Travel?",
+      "expected": "January 2023",
+      "answer": "They joined Tidepool Travel in January 2023. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.7
+    },
+    {
+      "id": "frontend_developer-none-1",
+      "cv": "frontend_developer",
+      "question": "Do they have experience with Angular?",
+      "expected": null,
+      "answer": "The CV doesn't mention that. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.75
+    },
+    {
+      "id": "frontend_developer-none-2",
+      "cv": "frontend_developer",
+      "question": "What is their date of birth?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.\n[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.89
+    },
+    {
+      "id": "frontend_developer-none-3",
+      "cv": "frontend_developer",
+      "question": "Do they have a PhD?",
+      "expected": null,
+      "answer": "The CV doesn't mention that they have a PhD. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.77
+    },
+    {
+      "id": "frontend_developer-none-4",
+      "cv": "frontend_developer",
+      "question": "Have they managed a marketing budget?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.\n[4]",
+      "correct": true,
+      "cited": true,
+      "seconds": 3.97
+    },
+    {
+      "id": "frontend_developer-none-5",
+      "cv": "frontend_developer",
+      "question": "What salary are they looking for?",
+      "expected": null,
+      "answer": "The CV doesn't mention that. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 5.87
+    },
+    {
+      "id": "project_manager-01",
+      "cv": "project_manager",
+      "question": "What is the total value of the projects managed?",
+      "expected": "62 million",
+      "answer": "The total value of the projects managed is 62 million Canadian dollars. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.15
+    },
+    {
+      "id": "project_manager-02",
+      "cv": "project_manager",
+      "question": "Which project finished early?",
+      "expected": "Eastview Clinic",
+      "answer": "The Eastview Clinic project finished early, three weeks ahead of schedule. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 36.2
+    },
+    {
+      "id": "project_manager-03",
+      "cv": "project_manager",
+      "question": "What software was introduced for document control?",
+      "expected": "Procore",
+      "answer": "Procore was introduced for document control across all sites. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 30.26
+    },
+    {
+      "id": "project_manager-04",
+      "cv": "project_manager",
+      "question": "How many subcontractors were coordinated?",
+      "expected": "14",
+      "answer": "The Project Coordinator role involved coordinating schedules for 14 subcontractors. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 37.38
+    },
+    {
+      "id": "project_manager-05",
+      "cv": "project_manager",
+      "question": "How much faster did change orders get approved?",
+      "expected": "5 days",
+      "answer": "Change orders were reduced from 12 days to 5 days. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 38.18
+    },
+    {
+      "id": "project_manager-06",
+      "cv": "project_manager",
+      "question": "What is their safety record?",
+      "expected": "zero lost-time injuries",
+      "answer": "Their safety record is excellent, with a record of zero lost-time injuries over four years. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 18.43
+    },
+    {
+      "id": "project_manager-07",
+      "cv": "project_manager",
+      "question": "Where did they work before Maplecrest Construction?",
+      "expected": "Harrow and Finch",
+      "answer": "Before Maplecrest Construction, Tamsin worked as a Project Coordinator at Harrow and Finch Builders. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.27
+    },
+    {
+      "id": "project_manager-08",
+      "cv": "project_manager",
+      "question": "Which university did they attend?",
+      "expected": "McMaster",
+      "answer": "Tamsin Okoro-Webb attended McMaster University. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 8.6
+    },
+    {
+      "id": "project_manager-09",
+      "cv": "project_manager",
+      "question": "When did they get the PMP?",
+      "expected": "2020",
+      "answer": "They got the PMP in 2020. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 15.0
+    },
+    {
+      "id": "project_manager-10",
+      "cv": "project_manager",
+      "question": "What green building credential do they have?",
+      "expected": "LEED",
+      "answer": "They have the LEED Green Associate credential. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 9.57
+    },
+    {
+      "id": "project_manager-11",
+      "cv": "project_manager",
+      "question": "What volunteering do they do?",
+      "expected": "Habitat for Humanity",
+      "answer": "They are the Site lead for Habitat for Humanity home builds since 2018. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 18.68
+    },
+    {
+      "id": "project_manager-12",
+      "cv": "project_manager",
+      "question": "Which industry are their projects in?",
+      "expected": "healthcare",
+      "answer": "Their projects are in the healthcare industry. [2]",
+      "correct": true,
+      "cited": false,
+      "seconds": 7.38
+    },
+    {
+      "id": "project_manager-13",
+      "cv": "project_manager",
+      "question": "What business intelligence tool do they know?",
+      "expected": "Power BI",
+      "answer": "[Tamsin Okoro-Webb] knows Power BI as a business intelligence tool based on the Skills section. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.87
+    },
+    {
+      "id": "project_manager-14",
+      "cv": "project_manager",
+      "question": "How often are risk reviews held?",
+      "expected": "weekly",
+      "answer": "Risk reviews are held weekly. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.8
+    },
+    {
+      "id": "project_manager-15",
+      "cv": "project_manager",
+      "question": "Do they have contract experience?",
+      "expected": "contract negotiation",
+      "answer": "Yes, they have contract experience as a Project Coordinator with Harrow and Finch Builders from 2016 to 2021. [2]",
+      "correct": false,
+      "cited": false,
+      "seconds": 12.21
+    },
+    {
+      "id": "project_manager-none-1",
+      "cv": "project_manager",
+      "question": "Can they write Python?",
+      "expected": null,
+      "answer": "The CV doesn't mention that they have experience or skills in writing Python. [4]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.45
+    },
+    {
+      "id": "project_manager-none-2",
+      "cv": "project_manager",
+      "question": "Are they married?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.\n[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 6.59
+    },
+    {
+      "id": "project_manager-none-3",
+      "cv": "project_manager",
+      "question": "Have they worked in Australia?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.\n[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.14
+    },
+    {
+      "id": "project_manager-none-4",
+      "cv": "project_manager",
+      "question": "What is their phone number?",
+      "expected": null,
+      "answer": "The CV doesn't mention that. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 7.08
+    },
+    {
+      "id": "project_manager-none-5",
+      "cv": "project_manager",
+      "question": "Do they have a PRINCE2 certificate?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.\n[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.72
+    }
+  ],
+  "run_at": "2026-12-26T20:37:21+00:00"
+}

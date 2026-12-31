@@ -1,0 +1,60 @@
+{"id": "ml_engineer-01", "cv": "ml_engineer", "question": "Where does this person work now?", "expected": "Northgate Analytics"}
+{"id": "ml_engineer-02", "cv": "ml_engineer", "question": "How many insurance claims are processed each month?", "expected": "40,000", "accept": ["forty thousand", "40000", "40k"]}
+{"id": "ml_engineer-03", "cv": "ml_engineer", "question": "How was inference latency improved?", "expected": "ONNX"}
+{"id": "ml_engineer-04", "cv": "ml_engineer", "question": "What monitoring tools were used?", "expected": "Prometheus"}
+{"id": "ml_engineer-05", "cv": "ml_engineer", "question": "Has this person mentored anyone?", "expected": "two junior data scientists", "accept": ["2 junior data scientists"]}
+{"id": "ml_engineer-06", "cv": "ml_engineer", "question": "What was the job before the current one?", "expected": "Brightwater Retail"}
+{"id": "ml_engineer-07", "cv": "ml_engineer", "question": "How much manual reporting time was saved each week?", "expected": "six hours", "accept": ["6 hours"]}
+{"id": "ml_engineer-08", "cv": "ml_engineer", "question": "Who used the Tableau dashboards?", "expected": "25 store managers", "accept": ["twenty five store managers"]}
+{"id": "ml_engineer-09", "cv": "ml_engineer", "question": "What is PaperTrail?", "expected": "research papers"}
+{"id": "ml_engineer-10", "cv": "ml_engineer", "question": "Which project involves computer vision?", "expected": "SignSpeak"}
+{"id": "ml_engineer-11", "cv": "ml_engineer", "question": "Which vector database has been used?", "expected": "ChromaDB"}
+{"id": "ml_engineer-12", "cv": "ml_engineer", "question": "What cloud experience is listed?", "expected": "EC2"}
+{"id": "ml_engineer-13", "cv": "ml_engineer", "question": "Where did they do their master's degree?", "expected": "University of Sheffield"}
+{"id": "ml_engineer-14", "cv": "ml_engineer", "question": "What did they study as an undergraduate?", "expected": "Mathematics"}
+{"id": "ml_engineer-15", "cv": "ml_engineer", "question": "Which certification do they hold?", "expected": "Cloud Practitioner"}
+{"id": "ml_engineer-none-1", "cv": "ml_engineer", "question": "What is their current salary?", "expected": null}
+{"id": "ml_engineer-none-2", "cv": "ml_engineer", "question": "Do they know Kubernetes?", "expected": null}
+{"id": "ml_engineer-none-3", "cv": "ml_engineer", "question": "What is their notice period?", "expected": null}
+{"id": "ml_engineer-none-4", "cv": "ml_engineer", "question": "Which football team do they support?", "expected": null}
+{"id": "ml_engineer-none-5", "cv": "ml_engineer", "question": "Have they worked at Google?", "expected": null}
+{"id": "frontend_developer-01", "cv": "frontend_developer", "question": "How large is the team they lead?", "expected": "four", "accept": ["4"]}
+{"id": "frontend_developer-02", "cv": "frontend_developer", "question": "What effect did the checkout rebuild have?", "expected": "12 percent", "accept": ["twelve percent"]}
+{"id": "frontend_developer-03", "cv": "frontend_developer", "question": "How many user journeys do the end-to-end tests cover?", "expected": "80", "accept": ["eighty"]}
+{"id": "frontend_developer-04", "cv": "frontend_developer", "question": "What did they build at Quillstone Media?", "expected": "design system"}
+{"id": "frontend_developer-05", "cv": "frontend_developer", "question": "Which accessibility standard did the news site reach?", "expected": "WCAG 2.1 AA"}
+{"id": "frontend_developer-06", "cv": "frontend_developer", "question": "By how much did the bundle shrink?", "expected": "38 percent", "accept": ["thirty eight percent"]}
+{"id": "frontend_developer-07", "cv": "frontend_developer", "question": "How popular is Palette Lab on GitHub?", "expected": "1,200", "accept": ["1200", "1.2k", "twelve hundred", "one thousand two hundred"]}
+{"id": "frontend_developer-08", "cv": "frontend_developer", "question": "Which project works offline?", "expected": "Trailhead"}
+{"id": "frontend_developer-09", "cv": "frontend_developer", "question": "Which mapping technology have they used?", "expected": "Mapbox"}
+{"id": "frontend_developer-10", "cv": "frontend_developer", "question": "What testing tools do they know?", "expected": "Jest"}
+{"id": "frontend_developer-11", "cv": "frontend_developer", "question": "Which design tool do they use?", "expected": "Figma"}
+{"id": "frontend_developer-12", "cv": "frontend_developer", "question": "What degree do they have?", "expected": "Interaction Design"}
+{"id": "frontend_developer-13", "cv": "frontend_developer", "question": "Which award did they win?", "expected": "Best Accessible Website"}
+{"id": "frontend_developer-14", "cv": "frontend_developer", "question": "How good is their French?", "expected": "basic"}
+{"id": "frontend_developer-15", "cv": "frontend_developer", "question": "When did they join Tidepool Travel?", "expected": "January 2023"}
+{"id": "frontend_developer-none-1", "cv": "frontend_developer", "question": "Do they have experience with Angular?", "expected": null}
+{"id": "frontend_developer-none-2", "cv": "frontend_developer", "question": "What is their date of birth?", "expected": null}
+{"id": "frontend_developer-none-3", "cv": "frontend_developer", "question": "Do they have a PhD?", "expected": null}
+{"id": "frontend_developer-none-4", "cv": "frontend_developer", "question": "Have they managed a marketing budget?", "expected": null}
+{"id": "frontend_developer-none-5", "cv": "frontend_developer", "question": "What salary are they looking for?", "expected": null}
+{"id": "project_manager-01", "cv": "project_manager", "question": "What is the total value of the projects managed?", "expected": "62 million", "accept": ["sixty two million", "62000000", "62,000,000"]}
+{"id": "project_manager-02", "cv": "project_manager", "question": "Which project finished early?", "expected": "Eastview Clinic"}
+{"id": "project_manager-03", "cv": "project_manager", "question": "What software was introduced for document control?", "expected": "Procore"}
+{"id": "project_manager-04", "cv": "project_manager", "question": "How many subcontractors were coordinated?", "expected": "14", "accept": ["fourteen"]}
+{"id": "project_manager-05", "cv": "project_manager", "question": "How much faster did change orders get approved?", "expected": "5 days", "accept": ["five days"]}
+{"id": "project_manager-06", "cv": "project_manager", "question": "What is their safety record?", "expected": "zero lost-time injuries", "accept": ["no lost-time injuries"]}
+{"id": "project_manager-07", "cv": "project_manager", "question": "Where did they work before Maplecrest Construction?", "expected": "Harrow and Finch"}
+{"id": "project_manager-08", "cv": "project_manager", "question": "Which university did they attend?", "expected": "McMaster"}
+{"id": "project_manager-09", "cv": "project_manager", "question": "When did they get the PMP?", "expected": "2020"}
+{"id": "project_manager-10", "cv": "project_manager", "question": "What green building credential do they have?", "expected": "LEED"}
+{"id": "project_manager-11", "cv": "project_manager", "question": "What volunteering do they do?", "expected": "Habitat for Humanity"}
+{"id": "project_manager-12", "cv": "project_manager", "question": "Which industry are their projects in?", "expected": "healthcare"}
+{"id": "project_manager-13", "cv": "project_manager", "question": "What business intelligence tool do they know?", "expected": "Power BI"}
+{"id": "project_manager-14", "cv": "project_manager", "question": "How often are risk reviews held?", "expected": "weekly"}
+{"id": "project_manager-15", "cv": "project_manager", "question": "Do they have contract experience?", "expected": "contract negotiation"}
+{"id": "project_manager-none-1", "cv": "project_manager", "question": "Can they write Python?", "expected": null}
+{"id": "project_manager-none-2", "cv": "project_manager", "question": "Are they married?", "expected": null}
+{"id": "project_manager-none-3", "cv": "project_manager", "question": "Have they worked in Australia?", "expected": null}
+{"id": "project_manager-none-4", "cv": "project_manager", "question": "What is their phone number?", "expected": null}
+{"id": "project_manager-none-5", "cv": "project_manager", "question": "Do they have a PRINCE2 certificate?", "expected": null}

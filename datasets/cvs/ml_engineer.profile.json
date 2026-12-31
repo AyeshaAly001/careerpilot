@@ -1,0 +1,24 @@
+{
+  "name": "Rowan Ellery",
+  "headline": "Machine Learning Engineer",
+  "summary": "Machine learning engineer with four years of experience building natural language processing services in Python. Comfortable taking models from notebook to production.",
+  "skills": ["Python", "SQL", "Bash", "PyTorch", "scikit-learn", "Hugging Face Transformers", "ONNX", "Docker", "Git", "GitHub Actions", "PostgreSQL", "FastAPI", "AWS S3", "EC2"],
+  "experience": [
+    {"title": "Machine Learning Engineer", "company": "Northgate Analytics", "period": "March 2024 - Present", "highlights": ["Built a document classification service that processes 40,000 insurance claims per month", "Reduced average inference latency from 900 ms to 310 ms by exporting models to ONNX", "Set up model monitoring with Prometheus and Grafana", "Mentored two junior data scientists"]},
+    {"title": "Data Analyst", "company": "Brightwater Retail", "period": "July 2022 - February 2024", "highlights": ["Automated weekly sales reporting, saving six hours of manual work each week", "Built Tableau dashboards used by 25 store managers", "Ran A/B tests on email campaigns"]}
+  ],
+  "education": [
+    {"qualification": "MSc Data Science, Distinction", "institution": "University of Sheffield", "period": "2021 - 2022"},
+    {"qualification": "BSc Mathematics, First Class Honours", "institution": "University of Hull", "period": "2018 - 2021"}
+  ],
+  "projects": [
+    {"name": "PaperTrail", "description": "A retrieval-augmented question answering tool for research papers with page-level citations.", "technologies": ["LangChain", "ChromaDB", "Streamlit"]},
+    {"name": "SignSpeak", "description": "A computer vision prototype that recognises 24 static hand signs from a webcam.", "technologies": ["MediaPipe"]}
+  ],
+  "weaknesses": [
+    {"area": "Projects", "issue": "Neither project says how well it performed.", "suggestion": "Add a measured result, such as answer accuracy for PaperTrail or recognition accuracy for SignSpeak."},
+    {"area": "Experience", "issue": "The document classification service has volume but no accuracy or business impact.", "suggestion": "State the classification accuracy or the review time it saved."},
+    {"area": "Cloud skills", "issue": "Only S3 and EC2 are listed, with no example of using them.", "suggestion": "Mention what was deployed on AWS and how."}
+  ],
+  "removed_claims": []
+}

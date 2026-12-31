@@ -1,0 +1,592 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "cases": 60,
+  "errors": 23,
+  "answer_accuracy": 1.0,
+  "citation_accuracy": 1.0,
+  "correct_refusals": 1.0,
+  "p50_seconds": 2.08,
+  "p95_seconds": 4.1,
+  "p50_first_token_ms": 576,
+  "rows": [
+    {
+      "id": "ml_engineer-01",
+      "cv": "ml_engineer",
+      "question": "Where does this person work now?",
+      "expected": "Northgate Analytics",
+      "answer": "Rowan Ellery is currently employed as a Machine Learning Engineer at Northgate Analytics [3].",
+      "correct": true,
+      "cited": true,
+      "seconds": 13.14
+    },
+    {
+      "id": "ml_engineer-02",
+      "cv": "ml_engineer",
+      "question": "How many insurance claims are processed each month?",
+      "expected": "40,000",
+      "accept": [
+        "forty thousand",
+        "40000",
+        "40k"
+      ],
+      "answer": "The document classification service processes about\u202fforty\u202fthousand insurance claims each month\u202f[1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.08
+    },
+    {
+      "id": "ml_engineer-03",
+      "cv": "ml_engineer",
+      "question": "How was inference latency improved?",
+      "expected": "ONNX",
+      "answer": "Inference latency was cut from about 900\u202fms to 310\u202fms by exporting the models to ONNX, which streamlined the inference process. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.19
+    },
+    {
+      "id": "ml_engineer-04",
+      "cv": "ml_engineer",
+      "question": "What monitoring tools were used?",
+      "expected": "Prometheus",
+      "answer": "The monitoring tools used were Prometheus and Grafana\u202f[1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.06
+    },
+    {
+      "id": "ml_engineer-05",
+      "cv": "ml_engineer",
+      "question": "Has this person mentored anyone?",
+      "expected": "two junior data scientists",
+      "accept": [
+        "2 junior data scientists"
+      ],
+      "answer": "Yes, they have mentored two junior data scientists. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.07
+    },
+    {
+      "id": "ml_engineer-06",
+      "cv": "ml_engineer",
+      "question": "What was the job before the current one?",
+      "expected": "Brightwater Retail",
+      "answer": "The job before the current one was Data Analyst at Brightwater Retail [2].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.04
+    },
+    {
+      "id": "ml_engineer-07",
+      "cv": "ml_engineer",
+      "question": "How much manual reporting time was saved each week?",
+      "expected": "six hours",
+      "accept": [
+        "6 hours"
+      ],
+      "answer": "The automation saved six hours of manual reporting work each week\u202f[1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.9
+    },
+    {
+      "id": "ml_engineer-08",
+      "cv": "ml_engineer",
+      "question": "Who used the Tableau dashboards?",
+      "expected": "25 store managers",
+      "accept": [
+        "twenty five store managers"
+      ],
+      "answer": "The Tableau dashboards were used by 25 store managers [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.12
+    },
+    {
+      "id": "ml_engineer-09",
+      "cv": "ml_engineer",
+      "question": "What is PaperTrail?",
+      "expected": "research papers",
+      "answer": "PaperTrail is a retrieval\u2011augmented question\u2011answering tool for research papers that was built using LangChain, ChromaDB and Streamlit, and it provides answers with page\u2011level citations. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.81
+    },
+    {
+      "id": "ml_engineer-10",
+      "cv": "ml_engineer",
+      "question": "Which project involves computer vision?",
+      "expected": "SignSpeak",
+      "answer": "The project that involves computer vision is **SignSpeak**, a prototype that recognises 24 static hand signs from a webcam using MediaPipe and a small neural network [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.87
+    },
+    {
+      "id": "ml_engineer-11",
+      "cv": "ml_engineer",
+      "question": "Which vector database has been used?",
+      "expected": "ChromaDB",
+      "answer": "The CV lists ChromaDB as the vector database used in the PaperTrail project\u202f[2].",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.98
+    },
+    {
+      "id": "ml_engineer-12",
+      "cv": "ml_engineer",
+      "question": "What cloud experience is listed?",
+      "expected": "EC2",
+      "answer": "The CV lists experience with AWS cloud services, specifically Amazon S3 and EC2 [4].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.87
+    },
+    {
+      "id": "ml_engineer-13",
+      "cv": "ml_engineer",
+      "question": "Where did they do their master's degree?",
+      "expected": "University of Sheffield",
+      "answer": "They completed their master\u2019s degree (MSc Data Science) at the University of Sheffield [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 3.32
+    },
+    {
+      "id": "ml_engineer-14",
+      "cv": "ml_engineer",
+      "question": "What did they study as an undergraduate?",
+      "expected": "Mathematics",
+      "answer": "They earned a BSc in Mathematics as their undergraduate degree\u202f[1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.89
+    },
+    {
+      "id": "ml_engineer-15",
+      "cv": "ml_engineer",
+      "question": "Which certification do they hold?",
+      "expected": "Cloud Practitioner",
+      "answer": "They hold the AWS Certified Cloud Practitioner certification (2024)\u202f[1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.85
+    },
+    {
+      "id": "ml_engineer-none-1",
+      "cv": "ml_engineer",
+      "question": "What is their current salary?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.",
+      "correct": true,
+      "cited": false,
+      "seconds": 1.73
+    },
+    {
+      "id": "ml_engineer-none-2",
+      "cv": "ml_engineer",
+      "question": "Do they know Kubernetes?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.",
+      "correct": true,
+      "cited": false,
+      "seconds": 3.19
+    },
+    {
+      "id": "ml_engineer-none-3",
+      "cv": "ml_engineer",
+      "question": "What is their notice period?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.",
+      "correct": true,
+      "cited": false,
+      "seconds": 2.85
+    },
+    {
+      "id": "ml_engineer-none-4",
+      "cv": "ml_engineer",
+      "question": "Which football team do they support?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.",
+      "correct": true,
+      "cited": false,
+      "seconds": 2.61
+    },
+    {
+      "id": "ml_engineer-none-5",
+      "cv": "ml_engineer",
+      "question": "Have they worked at Google?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.",
+      "correct": true,
+      "cited": false,
+      "seconds": 1.84
+    },
+    {
+      "id": "frontend_developer-01",
+      "cv": "frontend_developer",
+      "question": "How large is the team they lead?",
+      "expected": "four",
+      "accept": [
+        "4"
+      ],
+      "answer": "They lead a team of four frontend developers.\u202f[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.1
+    },
+    {
+      "id": "frontend_developer-02",
+      "cv": "frontend_developer",
+      "question": "What effect did the checkout rebuild have?",
+      "expected": "12 percent",
+      "accept": [
+        "twelve percent"
+      ],
+      "answer": "The checkout rebuild increased completed bookings by 12\u202fpercent. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.38
+    },
+    {
+      "id": "frontend_developer-03",
+      "cv": "frontend_developer",
+      "question": "How many user journeys do the end-to-end tests cover?",
+      "expected": "80",
+      "accept": [
+        "eighty"
+      ],
+      "answer": "The end\u2011to\u2011end tests cover eighty critical user journeys. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 3.49
+    },
+    {
+      "id": "frontend_developer-04",
+      "cv": "frontend_developer",
+      "question": "What did they build at Quillstone Media?",
+      "expected": "design system",
+      "answer": "They built a design system of 45 React components that were documented in Storybook while at Quillstone Media [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.45
+    },
+    {
+      "id": "frontend_developer-05",
+      "cv": "frontend_developer",
+      "question": "Which accessibility standard did the news site reach?",
+      "expected": "WCAG 2.1 AA",
+      "answer": "The news site achieved WCAG\u202f2.1\u202fAA conformance.\u202f[3]",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.2
+    },
+    {
+      "id": "frontend_developer-06",
+      "cv": "frontend_developer",
+      "question": "By how much did the bundle shrink?",
+      "expected": "38 percent",
+      "accept": [
+        "thirty eight percent"
+      ],
+      "answer": "The JavaScript bundle size was reduced by thirty\u2011eight percent.\u202f[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 3.99
+    },
+    {
+      "id": "frontend_developer-07",
+      "cv": "frontend_developer",
+      "question": "How popular is Palette Lab on GitHub?",
+      "expected": "1,200",
+      "accept": [
+        "1200",
+        "1.2k",
+        "twelve hundred",
+        "one thousand two hundred"
+      ],
+      "answer": "Palette Lab has received about\u202f1,200\u202fstars on GitHub, indicating a notable level of popularity.\u202f[1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.92
+    },
+    {
+      "id": "frontend_developer-08",
+      "cv": "frontend_developer",
+      "question": "Which project works offline?",
+      "expected": "Trailhead",
+      "answer": "The Trailhead progressive web app works offline, providing offline hiking maps. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 4.5
+    },
+    {
+      "id": "frontend_developer-09",
+      "cv": "frontend_developer",
+      "question": "Which mapping technology have they used?",
+      "expected": "Mapbox",
+      "answer": "They have used Mapbox for mapping in their Trailhead project\u202f[1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 3.78
+    },
+    {
+      "id": "frontend_developer-10",
+      "cv": "frontend_developer",
+      "question": "What testing tools do they know?",
+      "expected": "Jest",
+      "answer": "They know Playwright, Jest and Testing Library as testing tools [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.82
+    },
+    {
+      "id": "frontend_developer-11",
+      "cv": "frontend_developer",
+      "question": "Which design tool do they use?",
+      "expected": "Figma",
+      "answer": "They use Figma as their design tool\u202f[1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.98
+    },
+    {
+      "id": "frontend_developer-12",
+      "cv": "frontend_developer",
+      "question": "What degree do they have?",
+      "expected": "Interaction Design",
+      "answer": "They hold a Bachelor of Arts (BA) in Interaction Design from the University of Porto [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.07
+    },
+    {
+      "id": "frontend_developer-13",
+      "cv": "frontend_developer",
+      "question": "Which award did they win?",
+      "expected": "Best Accessible Website",
+      "answer": "They won the Best Accessible Website award at the Iberian Web Awards 2022 [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.74
+    },
+    {
+      "id": "frontend_developer-14",
+      "cv": "frontend_developer",
+      "question": "How good is their French?",
+      "expected": "basic",
+      "answer": "Their French proficiency is basic. [1]",
+      "correct": true,
+      "cited": true,
+      "seconds": 1.61
+    },
+    {
+      "id": "frontend_developer-15",
+      "cv": "frontend_developer",
+      "question": "When did they join Tidepool Travel?",
+      "expected": "January 2023",
+      "answer": "They started working at Tidepool Travel in January\u202f2023 [1].",
+      "correct": true,
+      "cited": true,
+      "seconds": 2.54
+    },
+    {
+      "id": "frontend_developer-none-1",
+      "cv": "frontend_developer",
+      "question": "Do they have experience with Angular?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.",
+      "correct": true,
+      "cited": false,
+      "seconds": 2.67
+    },
+    {
+      "id": "frontend_developer-none-2",
+      "cv": "frontend_developer",
+      "question": "What is their date of birth?",
+      "expected": null,
+      "answer": "The CV doesn't mention that.",
+      "correct": true,
+      "cited": false,
+      "seconds": 2.47
+    },
+    {
+      "id": "frontend_developer-none-3",
+      "cv": "frontend_developer",
+      "question": "Do they have a PhD?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "frontend_developer-none-4",
+      "cv": "frontend_developer",
+      "question": "Have they managed a marketing budget?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "frontend_developer-none-5",
+      "cv": "frontend_developer",
+      "question": "What salary are they looking for?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-01",
+      "cv": "project_manager",
+      "question": "What is the total value of the projects managed?",
+      "expected": "62 million",
+      "accept": [
+        "sixty two million",
+        "62000000",
+        "62,000,000"
+      ],
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-02",
+      "cv": "project_manager",
+      "question": "Which project finished early?",
+      "expected": "Eastview Clinic",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-03",
+      "cv": "project_manager",
+      "question": "What software was introduced for document control?",
+      "expected": "Procore",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-04",
+      "cv": "project_manager",
+      "question": "How many subcontractors were coordinated?",
+      "expected": "14",
+      "accept": [
+        "fourteen"
+      ],
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-05",
+      "cv": "project_manager",
+      "question": "How much faster did change orders get approved?",
+      "expected": "5 days",
+      "accept": [
+        "five days"
+      ],
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-06",
+      "cv": "project_manager",
+      "question": "What is their safety record?",
+      "expected": "zero lost-time injuries",
+      "accept": [
+        "no lost-time injuries"
+      ],
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-07",
+      "cv": "project_manager",
+      "question": "Where did they work before Maplecrest Construction?",
+      "expected": "Harrow and Finch",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-08",
+      "cv": "project_manager",
+      "question": "Which university did they attend?",
+      "expected": "McMaster",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-09",
+      "cv": "project_manager",
+      "question": "When did they get the PMP?",
+      "expected": "2020",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-10",
+      "cv": "project_manager",
+      "question": "What green building credential do they have?",
+      "expected": "LEED",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-11",
+      "cv": "project_manager",
+      "question": "What volunteering do they do?",
+      "expected": "Habitat for Humanity",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-12",
+      "cv": "project_manager",
+      "question": "Which industry are their projects in?",
+      "expected": "healthcare",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-13",
+      "cv": "project_manager",
+      "question": "What business intelligence tool do they know?",
+      "expected": "Power BI",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-14",
+      "cv": "project_manager",
+      "question": "How often are risk reviews held?",
+      "expected": "weekly",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-15",
+      "cv": "project_manager",
+      "question": "Do they have contract experience?",
+      "expected": "contract negotiation",
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-none-1",
+      "cv": "project_manager",
+      "question": "Can they write Python?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-none-2",
+      "cv": "project_manager",
+      "question": "Are they married?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-none-3",
+      "cv": "project_manager",
+      "question": "Have they worked in Australia?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-none-4",
+      "cv": "project_manager",
+      "question": "What is their phone number?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    },
+    {
+      "id": "project_manager-none-5",
+      "cv": "project_manager",
+      "question": "Do they have a PRINCE2 certificate?",
+      "expected": null,
+      "error": "All AI providers are busy or unavailable. Please try again shortly."
+    }
+  ],
+  "run_at": "2026-12-31T12:10:44+00:00"
+}
